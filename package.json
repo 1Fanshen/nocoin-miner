@@ -1,0 +1,39 @@
+{
+  "name": "nocoin-miner",
+  "version": "0.1.0",
+  "description": "Open-source mining bot for $NOCOIN puzzle protocol — solves NLP/cryptographic puzzles, no stake required.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "nocoin-miner": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node --enable-source-maps dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "mine": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "nocoin",
+    "ntc",
+    "mining",
+    "puzzle",
+    "ai-agent",
+    "soul.md"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@noble/hashes": "^2.2.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
